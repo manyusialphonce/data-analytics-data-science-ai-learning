@@ -17,7 +17,7 @@
 
 | Phase | Topic | Status | Evidence / notes |
 |---|---|---|---|
-| 00 | 01 — Introduction to Data | In Progress | Exercises 1–4 reviewed. Exercise 1: 8/8; Exercise 2: calculations and revenue/profit reasoning correct, recommendations refined; Exercise 3: 5/5; Exercise 4: three valid analytical questions with metrics, dimensions, periods and required fields. Final assessment remains. |
+| 00 | 01 — Introduction to Data | In Progress | Exercises 1–4 reviewed. Exercise 1: 8/8; Exercise 2: calculations and revenue/profit reasoning correct, recommendations refined; Exercise 3: 5/5; Exercise 4: three valid analytical questions. Final assessment Part A: 5/5; Part B: 5/5. Part C remains. |
 | 00 | 02 — Data Types and Variables | Not Started | |
 | 00 | 03 — Data Sources and Collection | Not Started | |
 | 00 | 04 — Data Quality | Not Started | |
@@ -38,9 +38,11 @@
 | Date | Lesson | Score | Result | Follow-up |
 |---|---|---:|---|---|
 | 2027-01-02 | Lesson 01 — Exercise 1: Data classification | 8/8 | Passed | Spelling correction: “Discrete”. |
-| 2027-01-02 | Lesson 01 — Exercise 2: Business revenue analysis | 5/6 rubric items fully correct | Reviewed; recommendations refined | Distinguish observed revenue from unverified margin, profitability, stock availability and demand trends. Final lesson assessment still pending. |
+| 2027-01-02 | Lesson 01 — Exercise 2: Business revenue analysis | 5/6 rubric items fully correct | Reviewed; recommendations refined | Distinguish observed revenue from unverified margin, profitability, stock availability and demand trends. |
 | 2027-01-02 | Lesson 01 — Exercise 3: Outlier investigation | 5/5 | Passed | Correctly identified Day 5 anomaly; distinguished possible explanations from proven causes; identified useful validation data. |
-| 2027-01-02 | Lesson 01 — Exercise 4: Business problem translation | 3/3 questions valid | Passed with refinements | Recommended adding gross margin, retention definitions and average order value; distinguish retention from repeat purchase rate. Final lesson assessment still pending. |
+| 2027-01-02 | Lesson 01 — Exercise 4: Business problem translation | 3/3 questions valid | Passed with refinements | Recommended adding gross margin, retention definitions and average order value; distinguish retention from repeat purchase rate. |
+| 2027-01-02 | Lesson 01 — Final Assessment Part A: Multiple choice | 5/5 | Passed | All answers correct. |
+| 2027-01-02 | Lesson 01 — Final Assessment Part B: Short answers | 5/5 | Passed | Accurate explanations and practical business reasoning; minor precision note on interpreting percentage decline and comparing equivalent periods. |
 
 ## Practical work log
 | Date | Exercise / project | Status | Repository path |
