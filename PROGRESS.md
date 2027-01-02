@@ -17,7 +17,7 @@
 
 | Phase | Topic | Status | Evidence / notes |
 |---|---|---|---|
-| 00 | 01 — Introduction to Data | In Progress | Exercises 1–4 reviewed. Exercise 1: 8/8; Exercise 2: calculations and revenue/profit reasoning correct, recommendations refined; Exercise 3: 5/5; Exercise 4: three valid analytical questions. Final assessment Part A: 5/5; Part B: 5/5. Part C remains. |
+| 00 | 01 — Introduction to Data | Completed | Exercises 1–4 reviewed; final assessment 20/20 (100%). Demonstrated data classification, revenue calculations, data quality validation, anomaly investigation and business-question formulation. |
 | 00 | 02 — Data Types and Variables | Not Started | |
 | 00 | 03 — Data Sources and Collection | Not Started | |
 | 00 | 04 — Data Quality | Not Started | |
@@ -43,6 +43,8 @@
 | 2027-01-02 | Lesson 01 — Exercise 4: Business problem translation | 3/3 questions valid | Passed with refinements | Recommended adding gross margin, retention definitions and average order value; distinguish retention from repeat purchase rate. |
 | 2027-01-02 | Lesson 01 — Final Assessment Part A: Multiple choice | 5/5 | Passed | All answers correct. |
 | 2027-01-02 | Lesson 01 — Final Assessment Part B: Short answers | 5/5 | Passed | Accurate explanations and practical business reasoning; minor precision note on interpreting percentage decline and comparing equivalent periods. |
+| 2027-01-02 | Lesson 01 — Final Assessment Part C: Practical business analysis | 10/10 | Passed | Correct product revenue calculations (total TZS 410,000), data quality remediation, and analytical questions/metrics/data selection for customer growth without revenue growth. |
+| 2027-01-02 | Lesson 01 — Final Assessment overall | 20/20 (100%) | Passed — Lesson Completed | Parts A 5/5, B 5/5, C 10/10. Pass threshold 16/20; critical concepts demonstrated. |
 
 ## Practical work log
 | Date | Exercise / project | Status | Repository path |
@@ -51,6 +53,7 @@
 | 2027-01-02 | Product revenue calculation and business interpretation | Reviewed; recommendations refined | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
 | 2027-01-02 | Daily orders outlier investigation | Reviewed — 5/5 | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
 | 2027-01-02 | Business problem translation | Reviewed — 3 valid analytical questions | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
+| 2027-01-02 | Final Assessment Part C — practical business analysis | Reviewed — 10/10 | `00-foundations/lesson-01-introduction-to-data/ASSESSMENT.md` |
 
 ## Update policy
 Update this file after each reviewed lesson. Record actual outcomes; never mark work complete before reviewing answers and practical evidence.
