@@ -17,7 +17,7 @@
 
 | Phase | Topic | Status | Evidence / notes |
 |---|---|---|---|
-| 00 | 01 — Introduction to Data | In Progress | Exercise 1: 8/8 correct. Exercise 2: calculations and revenue/profit reasoning correct; recommendations reviewed and refined. Exercise 3: 5/5 correct; identified Day 5 outlier and proposed verification data. Exercise 4 and final assessment remain. |
+| 00 | 01 — Introduction to Data | In Progress | Exercises 1–4 reviewed. Exercise 1: 8/8; Exercise 2: calculations and revenue/profit reasoning correct, recommendations refined; Exercise 3: 5/5; Exercise 4: three valid analytical questions with metrics, dimensions, periods and required fields. Final assessment remains. |
 | 00 | 02 — Data Types and Variables | Not Started | |
 | 00 | 03 — Data Sources and Collection | Not Started | |
 | 00 | 04 — Data Quality | Not Started | |
@@ -40,6 +40,7 @@
 | 2027-01-02 | Lesson 01 — Exercise 1: Data classification | 8/8 | Passed | Spelling correction: “Discrete”. |
 | 2027-01-02 | Lesson 01 — Exercise 2: Business revenue analysis | 5/6 rubric items fully correct | Reviewed; recommendations refined | Distinguish observed revenue from unverified margin, profitability, stock availability and demand trends. Final lesson assessment still pending. |
 | 2027-01-02 | Lesson 01 — Exercise 3: Outlier investigation | 5/5 | Passed | Correctly identified Day 5 anomaly; distinguished possible explanations from proven causes; identified useful validation data. |
+| 2027-01-02 | Lesson 01 — Exercise 4: Business problem translation | 3/3 questions valid | Passed with refinements | Recommended adding gross margin, retention definitions and average order value; distinguish retention from repeat purchase rate. Final lesson assessment still pending. |
 
 ## Practical work log
 | Date | Exercise / project | Status | Repository path |
@@ -47,6 +48,7 @@
 | 2027-01-02 | Data type classification | Reviewed — 8/8 | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
 | 2027-01-02 | Product revenue calculation and business interpretation | Reviewed; recommendations refined | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
 | 2027-01-02 | Daily orders outlier investigation | Reviewed — 5/5 | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
+| 2027-01-02 | Business problem translation | Reviewed — 3 valid analytical questions | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
 
 ## Update policy
 Update this file after each reviewed lesson. Record actual outcomes; never mark work complete before reviewing answers and practical evidence.
