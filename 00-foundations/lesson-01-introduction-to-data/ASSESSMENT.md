@@ -57,3 +57,46 @@ Suggested pass threshold: 16/20, with no critical misunderstanding of revenue ve
 
 ## Result
 Pending learner submission and review.
+
+
+---
+
+## Final assessment administration record — 2027-01-02
+
+The learner completed the final assessment administered interactively in three parts. This is the recorded result of the assessment that was actually submitted and graded.
+
+| Part | Focus | Score | Result |
+|---|---|---:|---|
+| A | Multiple choice: analytics, data classification, continuous data, revenue formula, correlation vs causation | 5/5 | Passed |
+| B | Short answers: data vs information, discrete vs continuous, revenue/COGS/gross profit, data quality issues, investigating a sales decline | 5/5 | Passed |
+| C — Q11 | Sales performance calculations and product comparison | 4/4 | Passed |
+| C — Q12 | Data quality identification, remediation and validation before decisions | 3/3 | Passed |
+| C — Q13 | Business analysis of new-customer growth without revenue growth | 3/3 | Passed |
+| **Overall** | **Final assessment** | **20/20 (100%)** | **Passed** |
+
+### Part C — reviewed evidence
+
+**Q11 — Sales performance**
+- Rice: 40 × TZS 2,500 = TZS 100,000
+- Sugar: 30 × TZS 3,000 = TZS 90,000
+- Cooking Oil: 15 × TZS 8,000 = TZS 120,000
+- Flour: 50 × TZS 2,000 = TZS 100,000
+- Total revenue: TZS 410,000
+- Highest quantity: Flour (50 units)
+- Highest revenue: Cooking Oil (TZS 120,000)
+
+**Q12 — Data quality**
+Correctly identified missing Customer IDs, duplicate transactions, inconsistent date formats and negative quantities. Proposed checking source logs, standardizing dates, investigating returns/refunds and resolving missing IDs from trusted sources or marking them as unknown without fabricating values. Correctly explained why unvalidated data can produce misleading business decisions.
+
+**Q13 — Business analysis**
+Proposed valid questions about repeat purchasing/retention, average order value and acquisition channels/campaigns with discounts or refunds. Selected relevant metrics including Repeat Purchase Rate/Retention Rate, AOV and Revenue per Customer/Net Revenue. Identified customer, transaction, marketing and acquisition-cost data needed for analysis.
+
+### Completion decision
+
+- Final score: **20/20 (100%)**.
+- Pass threshold: **16/20**.
+- Critical concepts checked: data types and identifiers; revenue versus profit; data quality and validation; anomaly investigation; translating business problems into analytical questions.
+- **Lesson 01 status: Completed.**
+- Next lesson: **Lesson 02 — Data Types and Variables.**
+
+The score reflects this lesson's assessment only; it is not a claim of mastery of the full Data Analytics program.
