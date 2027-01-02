@@ -5,7 +5,7 @@
 **Daily study target:** 3–4 hours  
 **Current phase:** 00 — Data foundations  
 **Current lesson:** Lesson 01 — Introduction to Data  
-**Last updated:** 2026-12-30
+**Last updated:** 2027-01-02
 
 ## Status definitions
 - **Not Started** — not yet taught.
@@ -17,7 +17,7 @@
 
 | Phase | Topic | Status | Evidence / notes |
 |---|---|---|---|
-| 00 | 01 — Introduction to Data | In Progress | Initial lesson taught; exercises and assessment awaiting submission and review |
+| 00 | 01 — Introduction to Data | In Progress | Exercise 1: 8/8 correct. Exercise 2: calculations and revenue/profit reasoning correct; recommendations reviewed and refined. Exercises 3–4 and final assessment remain. |
 | 00 | 02 — Data Types and Variables | Not Started | |
 | 00 | 03 — Data Sources and Collection | Not Started | |
 | 00 | 04 — Data Quality | Not Started | |
@@ -37,12 +37,14 @@
 ## Assessment record
 | Date | Lesson | Score | Result | Follow-up |
 |---|---|---:|---|---|
-| — | — | — | Pending | No assessment has been graded yet |
+| 2027-01-02 | Lesson 01 — Exercise 1: Data classification | 8/8 | Passed | Spelling correction: “Discrete”. |
+| 2027-01-02 | Lesson 01 — Exercise 2: Business revenue analysis | 5/6 rubric items fully correct | Reviewed; recommendations refined | Distinguish observed revenue from unverified margin, profitability, stock availability and demand trends. Final lesson assessment still pending. |
 
 ## Practical work log
 | Date | Exercise / project | Status | Repository path |
 |---|---|---|---|
-| 2026-12-30 | Product revenue calculation exercise | Awaiting submission | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
+| 2027-01-02 | Data type classification | Reviewed — 8/8 | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
+| 2027-01-02 | Product revenue calculation and business interpretation | Reviewed; recommendations refined | `00-foundations/lesson-01-introduction-to-data/EXERCISES.md` |
 
 ## Update policy
 Update this file after each reviewed lesson. Record actual outcomes; never mark work complete before reviewing answers and practical evidence.
